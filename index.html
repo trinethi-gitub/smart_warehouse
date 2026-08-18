@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartStock – Smart Warehouse Management System</title>
+  
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  
+  <!-- Application Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Mount -->
+    <div id="sidebar-mount"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <!-- Top Header Mount -->
+      <div id="header-mount"></div>
+
+      <!-- Page Content Mount -->
+      <main class="page-content" id="page-content-mount"></main>
+    </div>
+  </div>
+
+  <!-- Application Scripts -->
+  <!-- 1. Store & State -->
+  <script src="js/store.js"></script>
+
+  <!-- 2. Reusable Components -->
+  <script src="js/components/StatusBadge.js"></script>
+  <script src="js/components/MetricCard.js"></script>
+  <script src="js/components/Sidebar.js"></script>
+  <script src="js/components/Header.js"></script>
+  <script src="js/components/Modal.js"></script>
+
+  <!-- 3. Operation Pages -->
+  <script src="js/pages/Dashboard.js"></script>
+  <script src="js/pages/Inventory.js"></script>
+  <script src="js/pages/Orders.js"></script>
+  <script src="js/pages/Picking.js"></script>
+  <script src="js/pages/Dispatch.js"></script>
+  <script src="js/pages/Exceptions.js"></script>
+  <script src="js/pages/Analytics.js"></script>
+
+  <!-- 4. Main App Controller -->
+  <script src="js/app.js"></script>
+</body>
+</html>
